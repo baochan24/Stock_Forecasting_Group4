@@ -488,3 +488,15 @@ TV6 post-test diagnosis: scripts/analyze_tv6_test_gap.py; reports/audits/TV6_Per
 - reports/tables/TV6_Final_Comparison.csv, TV6_Final_Per_Horizon.csv, TV6_Final_Per_Seed.csv: bảng tổng hợp/từng seed/horizon có nhãn giai đoạn.
 - reports/tables/TV6_Final_Tables_Provenance.json: hash nguồn và đầu ra của bảng.
 - reports/audits/TV6_Closure_and_Handoff.md: cài mới, công cụ nghiệm thu, bảng báo cáo và trạng thái bàn giao còn chờ bên ngoài.
+
+### Báo cáo chính coursework
+
+- reports/00_Coursework_Main_Report.md: bản nội dung chính tiếng Việt, tổng hợp bài toán/phương pháp/thực nghiệm/sản phẩm/giới hạn.
+- reports/00_Coursework_Main_Report.docx: bản Word để chỉnh sửa bìa/định dạng.
+- reports/00_Coursework_Main_Report.pdf: bản đọc/in có mục lục liên kết và số trang.
+- reports/00_Coursework_Main_Report.html: bản trung gian xuất PDF.
+- reports/figures/coursework_main/: sáu hình từ snapshot, logs và screenshot demo thật.
+- scripts/build_coursework_report_assets.py: sinh hình/bảng từ nguồn đã nghiệm thu, không train.
+- scripts/export_coursework_report.py: xuất Word/HTML/PDF từ Markdown.
+- scripts/requirements-report-lock.txt: dependencies riêng cho công cụ xuất báo cáo.
+- docs/TV6_Main_Report_Guide.md: vị trí file, cách biên tập và tái xuất.

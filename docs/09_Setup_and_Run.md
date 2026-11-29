@@ -1,5 +1,7 @@
 # Hướng dẫn cài đặt và chạy
 
+**Báo cáo chính:** [nội dung tổng hợp](../reports/00_Coursework_Main_Report.md), [Word](../reports/00_Coursework_Main_Report.docx), [PDF](../reports/00_Coursework_Main_Report.pdf). Cách chỉnh sửa/tái xuất ở [TV6_Main_Report_Guide.md](TV6_Main_Report_Guide.md); đây là báo cáo học thuật tổng hợp, khác các biên bản audit từng hạng mục.
+
 **Hoàn thiện bàn giao:** đã thử cài mới85 pins/pip check và62 tests API/handoff trên venv riêng,14 checks Chrome/5 tests JS đạt cùng máy. [Kết quả](../reports/audits/TV6_Closure_and_Handoff.md), [cách thành viên xuất biên bản](TV6_Member_Acceptance.md). Dùng gói web mới để có tùy chọn `--output`, `--python`, `--browser`; chưa xác nhận máy khác.
 
 **Audit cuối mục10:** [Đầu ra theo đề và cách bảo vệ](TV6_Coursework_Output_and_Defense.md), [báo cáo audit](../reports/audits/TV6_Item10_Final_Audit.md). Có builder/verifier gói runtime web mới, giữ nguyên release v1; xác nhận máy khác/quyền phân phối dữ liệu còn mở.
